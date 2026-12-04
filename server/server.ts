@@ -4,6 +4,7 @@ import cors from "cors";
 import catagoryRouter from "./routes/catagoryRoutes.js";
 import uploadRouter from "./routes/uploadRoute.js";
 import storeRouter from "./routes/storeRoute.js";
+import productRouter from "./routes/productRoutes.js";
 
 const app = express();
 
@@ -23,6 +24,7 @@ app.get("/", (req: Request, res: Response) => {
 app.use("/api/catagories", catagoryRouter);
 app.use("/api/upload", uploadRouter);
 app.use("/api/stores", storeRouter);
+app.use("/api/products", productRouter);
 
 app.listen(port, () => {
   console.log(`Server is running at http://localhost:${port}`);
